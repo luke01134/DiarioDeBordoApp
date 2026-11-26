@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace DiarioDeBordoApp
+namespace DiarioDeBordoDomain
 {
     public class Registro
     {

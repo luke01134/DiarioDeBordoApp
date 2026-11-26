@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DiarioDeBordoApp
+namespace DiarioDeBordoDomain
 {
     // O ':' significa que Manutencao herda de Registro (Classe Filha)
     public class Manutencao : Registro

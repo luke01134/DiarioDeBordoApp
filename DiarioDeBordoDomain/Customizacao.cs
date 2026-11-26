@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 
-namespace DiarioDeBordoApp
+namespace DiarioDeBordoDomain
 {
     // Herda de Registro (Classe Filha)
     public class Customizacao : Registro
