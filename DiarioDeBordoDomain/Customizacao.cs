@@ -13,6 +13,7 @@ namespace DiarioDeBordoDomain
         // Atributo específico da Customização
         public string MarcaDaPeca { get; set; }
 
+        public Customizacao() { }
         // Construtor usando 'base' para inicializar os atributos da mãe
         public Customizacao(DateTime data, string descricao, decimal custo, int quilometragemNoDia, Fornecedor fornecedor, string marcaDaPeca)
             : base(data, descricao, custo, quilometragemNoDia, fornecedor)

@@ -1,8 +1,11 @@
 ﻿using System;
+using DiarioDeBordoDomain.Base;
 
 namespace DiarioDeBordoDomain
 {
-    public class Registro
+    public class Registro : BaseEntity<int>
+
+
     {
         // Atributos base
         public DateTime Data { get; set; }
@@ -12,6 +15,8 @@ namespace DiarioDeBordoDomain
 
         // Associação com a nova classe Fornecedor
         public Fornecedor Fornecedor { get; set; }
+
+        public Registro() { }
 
         // Construtor atualizado
         public Registro(DateTime data, string descricao, decimal custo, int quilometragemNoDia, Fornecedor fornecedor)

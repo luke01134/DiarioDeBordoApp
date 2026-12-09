@@ -1,8 +1,9 @@
 ﻿using System;
+using DiarioDeBordoDomain.Base;
 
 namespace DiarioDeBordoDomain
 {
-    public class Fornecedor
+    public class Fornecedor : BaseEntity<int>
     {
         public string Nome { get; set; }
         public string Telefone { get; set; }
@@ -12,5 +13,8 @@ namespace DiarioDeBordoDomain
             Nome = nome;
             Telefone = telefone;
         }
+        public Fornecedor() { }
+
+        public override string ToString() => Nome;
     }
 }

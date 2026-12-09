@@ -3,9 +3,10 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using DiarioDeBordoDomain.Base;
 namespace DiarioDeBordoDomain
 {
-    public class Motocicleta
+    public class Motocicleta : BaseEntity<int>
     {
         public string Modelo { get; set; }
         public string Placa { get; set; }
@@ -17,6 +18,7 @@ namespace DiarioDeBordoDomain
             Placa = placa;
             QuilometragemAtual = quilometragemAtual;
         }
+        public Motocicleta() { }
 
         public void AtualizarQuilometragem(int novaKm)
         {

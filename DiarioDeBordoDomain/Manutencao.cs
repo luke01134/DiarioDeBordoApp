@@ -24,7 +24,7 @@ namespace DiarioDeBordoDomain
         {
             return kmAtual >= KmProximaTroca;
         }
-
+        public Manutencao() { }
         // Polimorfismo: Modifica o método herdado da mãe para exibir detalhes de manutenção
         public override string ObterResumo()
         {
