@@ -44,8 +44,8 @@ namespace DiarioDeBordoApp.Infra
             Services.AddTransient<CadastroMotocicleta>();
             Services.AddTransient<CadastroFornecedor>();
             Services.AddTransient<CadastroManutencao>();
-            Services.AddTransient<CadastroCustomizacao>();
-            ServiceProvider = Services.BuildServiceProvider();
+            Services.AddTransient<CadastroCustomizacao>();//instancia nova toda vez que uma janela for aberta
+            ServiceProvider = Services.BuildServiceProvider();//junta as configuracoes e cria o provedor de servicos
         }
     }
 }
