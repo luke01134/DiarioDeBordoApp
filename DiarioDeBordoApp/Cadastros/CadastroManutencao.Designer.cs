@@ -67,7 +67,7 @@
             txtId.CharacterCasing = CharacterCasing.Normal;
             txtId.Depth = 0;
             txtId.Enabled = false;
-            txtId.Font = new Font("Roboto", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
+            txtId.Font = new Font("Microsoft Sans Serif", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
             txtId.HideSelection = true;
             txtId.LeadingIcon = null;
             txtId.Location = new Point(3, 18);
@@ -98,7 +98,7 @@
             txtDescricao.BackgroundImageLayout = ImageLayout.None;
             txtDescricao.CharacterCasing = CharacterCasing.Normal;
             txtDescricao.Depth = 0;
-            txtDescricao.Font = new Font("Roboto", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
+            txtDescricao.Font = new Font("Microsoft Sans Serif", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
             txtDescricao.HideSelection = true;
             txtDescricao.LeadingIcon = null;
             txtDescricao.Location = new Point(6, 72);
@@ -129,7 +129,7 @@
             txtCusto.BackgroundImageLayout = ImageLayout.None;
             txtCusto.CharacterCasing = CharacterCasing.Normal;
             txtCusto.Depth = 0;
-            txtCusto.Font = new Font("Roboto", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
+            txtCusto.Font = new Font("Microsoft Sans Serif", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
             txtCusto.HideSelection = true;
             txtCusto.LeadingIcon = null;
             txtCusto.Location = new Point(6, 126);
@@ -160,7 +160,7 @@
             txtQuilometragem.BackgroundImageLayout = ImageLayout.None;
             txtQuilometragem.CharacterCasing = CharacterCasing.Normal;
             txtQuilometragem.Depth = 0;
-            txtQuilometragem.Font = new Font("Roboto", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
+            txtQuilometragem.Font = new Font("Microsoft Sans Serif", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
             txtQuilometragem.HideSelection = true;
             txtQuilometragem.LeadingIcon = null;
             txtQuilometragem.Location = new Point(7, 180);
@@ -191,7 +191,7 @@
             txtKmProximaTroca.BackgroundImageLayout = ImageLayout.None;
             txtKmProximaTroca.CharacterCasing = CharacterCasing.Normal;
             txtKmProximaTroca.Depth = 0;
-            txtKmProximaTroca.Font = new Font("Roboto", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
+            txtKmProximaTroca.Font = new Font("Microsoft Sans Serif", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
             txtKmProximaTroca.HideSelection = true;
             txtKmProximaTroca.LeadingIcon = null;
             txtKmProximaTroca.Location = new Point(7, 234);
@@ -238,7 +238,6 @@
             label1.Size = new Size(67, 15);
             label1.TabIndex = 9;
             label1.Text = "Fornecedor";
-           
             // 
             // label2
             // 

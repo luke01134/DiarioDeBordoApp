@@ -14,7 +14,7 @@ namespace DiarioDeBordoService
         public Motocicleta Moto { get; set; }
         public List<Registro> ListaRegistros { get; set; }
 
-        // Eventos para Programação Orientada a Eventos (POE)
+        // Eventos 
         public event EventHandler RegistroAdicionado;
         public event EventHandler<string> AlertaManutencao;
 

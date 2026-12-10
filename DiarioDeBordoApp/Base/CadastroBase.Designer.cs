@@ -37,6 +37,7 @@
             materialButton2 = new ReaLTaiizor.Controls.MaterialButton();
             btnNovo = new ReaLTaiizor.Controls.MaterialButton();
             dataGridViewConsulta = new DataGridView();
+            lblTotalGasto = new Label();
             tabControl1.SuspendLayout();
             tabPage1.SuspendLayout();
             btnEditar.SuspendLayout();
@@ -107,6 +108,7 @@
             // 
             // btnEditar
             // 
+            btnEditar.Controls.Add(lblTotalGasto);
             btnEditar.Controls.Add(btnExcluir);
             btnEditar.Controls.Add(materialButton2);
             btnEditar.Controls.Add(btnNovo);
@@ -187,6 +189,14 @@
             dataGridViewConsulta.Size = new Size(771, 272);
             dataGridViewConsulta.TabIndex = 0;
             // 
+            // lblTotalGasto
+            // 
+            lblTotalGasto.AutoSize = true;
+            lblTotalGasto.Location = new Point(276, 304);
+            lblTotalGasto.Name = "lblTotalGasto";
+            lblTotalGasto.Size = new Size(0, 15);
+            lblTotalGasto.TabIndex = 4;
+            // 
             // CadastroBase
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -214,5 +224,6 @@
         protected DataGridView dataGridViewConsulta;
         protected TabControl tabControl1;
         protected TabPage tabPage1;
+        protected Label lblTotalGasto;
     }
 }

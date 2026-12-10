@@ -5,6 +5,7 @@ using System.Windows.Forms;
 using DiarioDeBordoApp.Base;
 using DiarioDeBordoDomain;
 using DiarioDeBordoService.Base;
+using System.Linq;
 
 namespace DiarioDeBordoApp.Cadastros
 {
@@ -119,6 +120,9 @@ namespace DiarioDeBordoApp.Cadastros
             _manutencoes = _manutencaoService.Get();
             dataGridViewConsulta.DataSource = _manutencoes;
             dataGridViewConsulta.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+
+            var total = _manutencoes.Sum(m => m.Custo);
+            lblTotalGasto.Text = $"Total gasto: R$ {total:F2}";
         }
 
         protected override void CarregaRegistro(DataGridViewRow? linha)

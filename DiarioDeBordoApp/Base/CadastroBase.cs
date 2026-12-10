@@ -98,5 +98,10 @@ namespace DiarioDeBordoApp.Base
         protected virtual void Deletar(int id) { }
         protected virtual void CarregaGrid() { }
         protected virtual void CarregaRegistro(DataGridViewRow? linha) { }
+
+        private void btnEditar_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

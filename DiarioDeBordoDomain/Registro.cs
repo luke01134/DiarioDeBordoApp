@@ -18,9 +18,10 @@ namespace DiarioDeBordoDomain
 
         public Registro() { }
 
-        // Construtor atualizado
+        // Construtor 
         public Registro(DateTime data, string descricao, decimal custo, int quilometragemNoDia, Fornecedor fornecedor)
         {
+            //propiedade e parametro
             Data = data;
             Descricao = descricao;
             Custo = custo;
@@ -32,7 +33,7 @@ namespace DiarioDeBordoDomain
         public virtual string ObterResumo()
         {
             string nomeFornecedor = Fornecedor != null ? Fornecedor.Nome : "N/A";
-            return $"{Data.ToShortDateString()} - {Descricao} | R$ {Custo:F2} | Local: {nomeFornecedor}";
+            return $"{Data.ToShortDateString()} - {Descricao} | R$ {Custo:F2} | Local: {nomeFornecedor}"; // $ = interpola a string para misturar texto com a variável total
         }
     }
 }

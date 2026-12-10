@@ -20,7 +20,6 @@ namespace DiarioDeBordoApp.Infra
         {
             Services = new ServiceCollection();
 
-            // Conexao com o PostgreSQL
             var connectionString = "Host=localhost;Port=5432;Database=diario_bordo_ef;Username=postgres;Password=Luc@slima011";
 
             Services.AddDbContext<MyDBContext>(options =>

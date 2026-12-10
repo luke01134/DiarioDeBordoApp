@@ -12,7 +12,9 @@ namespace DiarioDeBordoRepository.Context
         public MyDBContext(DbContextOptions<MyDBContext> options) : base(options)
         {
             Database.EnsureCreated();
-        }
+        } 
+
+        //mapeando as 4 entidades
 
         public DbSet<Motocicleta> Motocicletas { get; set; }
         public DbSet<Fornecedor> Fornecedores { get; set; }
@@ -22,7 +24,7 @@ namespace DiarioDeBordoRepository.Context
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
-            // Os mapeamentos (Mapping) entrarão aqui no próximo passo
+         
         }
     }
 }
