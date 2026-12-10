@@ -11,7 +11,7 @@ namespace DiarioDeBordoApp
     {
         public FormPrincipal()
         {
-                
+            InitializeComponent();
         }
 
         private void ExibeFormulario<TFormulario>() where TFormulario : Form
